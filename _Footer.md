@@ -1,1 +1,1 @@
-Copyright 2023-Present Wrapper: Classic Development Team
+Copyright 2023 Wrapper: Classic Development Team
